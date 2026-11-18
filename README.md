@@ -8,9 +8,7 @@ This portfolio showcases my background, technical interests, projects, skills an
 
 🌐 Live Website
 
-"Visit My Portfolio" (#)
-
-Replace the placeholder with your deployed website URL.
+Visit My Portfolio at https://isaacokonya.netlify.app
 
 👨‍💻 About Me
 
@@ -82,9 +80,9 @@ To explore the project on your computer:
 📬 Connect With Me
 
 - GitHub: "isaac-easie" (https://github.com/isaac-easie)
-- LinkedIn: Add your LinkedIn profile.
-- Email: Add your professional email.
-- Portfolio: Add your live website URL.
+- LinkedIn: https://ug.linkedin.com/in/isaac-okonya-31808240a
+- Email: easieisaac@gmail.com
+- Portfolio: https://isaacokonya.netlify.app
 
 🏷️ Brand
 
@@ -92,7 +90,7 @@ iSAX TECH HUB
 
 Fast. Reliable. Friendly.
 
-#KEEP IT iSAX
+#KEEPITiSAX
 
 ---
 
